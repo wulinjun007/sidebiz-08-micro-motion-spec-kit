@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微动效组件母版 v0.1 预览（原创，自制）</title>
+<link rel="stylesheet" href="../tokens-build/motion.css">
+<style>
+body{margin:0;background:#e9d8b4;font:15px/1.5 "PingFang SC","Noto Sans SC",sans-serif;color:#111;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:24px;min-height:100vh;box-sizing:border-box}
+.cell{border:2px solid #111;background:#f3e6c8;padding:14px;position:relative;min-height:120px}
+.cell h4{margin:0 0 10px;font:600 12px/1 ui-monospace,monospace;letter-spacing:.08em}
+.btn{font:600 15px/1 inherit;padding:12px 18px;background:#111;color:#f3e6c8;border:0;transition:transform var(--motion-duration-fast) var(--motion-easing-standard)}
+.btn.pressed{transform:scale(var(--motion-distance-press))}
+.toggle{width:48px;height:28px;border:2px solid #111;border-radius:16px;position:relative;background:#f3e6c8;transition:background-color var(--motion-duration-base) var(--motion-easing-standard)}
+.toggle i{position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#111;transition:transform var(--motion-duration-base) var(--motion-easing-standard)}
+.toggle.on{background:#c8102e}.toggle.on i{transform:translateX(var(--motion-distance-toggle));background:#f3e6c8}
+.toast{position:absolute;left:14px;right:14px;bottom:14px;background:#111;color:#f3e6c8;padding:10px 12px;opacity:0;transform:translateY(var(--motion-distance-toast));transition:opacity var(--motion-duration-base) var(--motion-easing-enter),transform var(--motion-duration-base) var(--motion-easing-enter)}
+.toast.show{opacity:1;transform:none}
+.spinner{width:28px;height:28px;border:3px solid #11111133;border-top-color:#c8102e;border-radius:50%;animation:spin 800ms linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.modal{background:#f3e6c8;border:2px solid #111;padding:12px;opacity:0;transform:scale(.96);transition:opacity var(--motion-duration-base) var(--motion-easing-enter),transform var(--motion-duration-base) var(--motion-easing-enter)}
+.modal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:1ms!important;animation:none!important}.spinner{border-top-color:#11111133}.spinner::after{content:"加载中";display:block;margin:4px 0 0 36px;font-size:12px;white-space:nowrap}}
+</style></head><body>
+<div class="cell"><h4>BUTTON · press</h4><button class="btn" id="btn">提交</button></div>
+<div class="cell"><h4>TOGGLE · on/off</h4><div class="toggle" id="tg" role="switch" aria-checked="false"><i></i></div></div>
+<div class="cell"><h4>TOAST · enter</h4><div class="toast" id="toast" role="status">已保存</div></div>
+<div class="cell"><h4>LOADING · spinner</h4><div class="spinner" id="sp" aria-label="加载中"></div></div>
+<div class="cell"><h4>MODAL · enter</h4><div class="modal" id="modal" role="dialog">确认删除？</div></div>
+<div class="cell"><h4>SPEC</h4><p style="margin:0;font:12px/1.6 ui-monospace,monospace">fast 120ms · base 200ms<br>standard (0.2,0,0,1)<br>enter (0,0,0.2,1)<br>reduced-motion → 1ms</p></div>
+<script>
+window.K={press:function(){var b=document.getElementById('btn');b.classList.add('pressed');setTimeout(function(){b.classList.remove('pressed')},160)},
+toggle:function(){var t=document.getElementById('tg');t.classList.toggle('on');t.setAttribute('aria-checked',t.classList.contains('on'))},
+toast:function(){document.getElementById('toast').classList.toggle('show')},
+modal:function(){document.getElementById('modal').classList.toggle('show')}};
+</script></body></html>

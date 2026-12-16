@@ -1,0 +1,23 @@
+{
+ "lottie_web": "5.13.0",
+ "spinner": {
+  "frames": 48,
+  "ms": 800,
+  "distinct_frames": 4,
+  "hashes": [
+   "87bc3349",
+   "06dbdadf",
+   "2c97bfea",
+   "2b495206"
+  ]
+ },
+ "press": {
+  "frames": 14,
+  "transform_at_peak": "matrix(0.9700000286102295,0,0,0.9700000286102295,60,60)"
+ },
+ "page_errors": 0,
+ "files": [
+  "samples/lottie/spinner.json",
+  "samples/lottie/press.json"
+ ]
+}

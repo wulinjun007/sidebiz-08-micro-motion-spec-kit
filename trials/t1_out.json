@@ -1,0 +1,10 @@
+{
+ "style_dictionary": "5.8.1",
+ "css_vars": 15,
+ "sample": [
+  "--motion-duration-base: 0.2s",
+  "--motion-easing-standard: cubic-bezier(0.2, 0, 0, 1)",
+  "--motion-hmi-feedback-max: 0.3s"
+ ],
+ "ms": 123
+}

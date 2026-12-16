@@ -1,0 +1,17 @@
+{
+  "MotionDurationInstant": "80ms",
+  "MotionDurationFast": "120ms",
+  "MotionDurationBase": "200ms",
+  "MotionDurationSlow": "320ms",
+  "MotionDurationPage": "400ms",
+  "MotionEasingStandard": [0.2,0,0,1],
+  "MotionEasingEnter": [0,0,0.2,1],
+  "MotionEasingExit": [0.4,0,1,1],
+  "MotionEasingLinear": [0,0,1,1],
+  "MotionDistancePress": 0.97,
+  "MotionDistanceToast": "16px",
+  "MotionDistanceToggle": "20px",
+  "MotionHmiFeedbackMax": "300ms",
+  "MotionHmiGlanceMax": "2000ms",
+  "MotionHmiLoopWhileDriving": 0
+}

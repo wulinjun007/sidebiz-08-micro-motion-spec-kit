@@ -1,0 +1,21 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --motion-duration-instant: 0.08s; /** 按下反馈 */
+  --motion-duration-fast: 0.12s; /** 按钮、离场 */
+  --motion-duration-base: 0.2s; /** 开关、Toast 入场、弹窗 */
+  --motion-duration-slow: 0.32s; /** 面板展开 */
+  --motion-duration-page: 0.4s; /** 页面级转场（驾驶中禁用） */
+  --motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-easing-enter: cubic-bezier(0, 0, 0.2, 1);
+  --motion-easing-exit: cubic-bezier(0.4, 0, 1, 1);
+  --motion-easing-linear: cubic-bezier(0, 0, 1, 1);
+  --motion-distance-press: 0.97; /** 按下缩放 */
+  --motion-distance-toast: 16px;
+  --motion-distance-toggle: 20px;
+  --motion-hmi-feedback-max: 0.3s; /** 驾驶中单次反馈动效上限（建议值） */
+  --motion-hmi-glance-max: 2s; /** NHTSA 单次视线离开道路 ≤2s 指南 */
+  --motion-hmi-loop-while-driving: 0; /** 驾驶中禁止吸引注意的循环动画（建议值） */
+}

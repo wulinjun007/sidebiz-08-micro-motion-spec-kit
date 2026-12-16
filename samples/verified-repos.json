@@ -1,0 +1,217 @@
+{
+ "retrieved": "2026-12-17 04:15–04:20 上海时间",
+ "included": 20,
+ "excluded": {
+  "shadcn-ui/ui": "通用组件库，与动效规范关系弱",
+  "storybookjs/storybook": "组件工作台，与动效规范关系弱",
+  "theatre-js/theatre": "最近提交 2024-04-11，维护停滞"
+ },
+ "raw": {
+  "motiondivision/motion": {
+   "full": "motiondivision/motion",
+   "stars": 36755,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "A modern animation library for React and JavaScript",
+   "sha": "95c12c6",
+   "date": "2026-12-15"
+  },
+  "airbnb/lottie-web": {
+   "full": "airbnb/lottie-web",
+   "stars": 33063,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Render After Effects animations natively on Web, Android and iOS, and React Native. http:/",
+   "sha": "bede03d",
+   "date": "2024-11-19"
+  },
+  "greensock/gsap": {
+   "full": "greensock/GSAP",
+   "stars": 32390,
+   "archived": "false",
+   "desc": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything Ja",
+   "sha": "5e6c35f",
+   "date": "2026-11-04"
+  },
+  "lottiefiles/dotlottie-web": {
+   "full": "LottieFiles/dotlottie-web",
+   "stars": 982,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "High-performance Lottie \\u0026 dotLottie web player powered by Rust + WASM, with React, Vu",
+   "sha": "2927c8d",
+   "date": "2026-12-15"
+  },
+  "animate-css/animate.css": {
+   "full": "animate-css/animate.css",
+   "stars": 83139,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.",
+   "sha": "3f8ab23",
+   "date": "2024-03-02"
+  },
+  "juliangarnier/anime": {
+   "full": "juliangarnier/anime",
+   "stars": 75969,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "JavaScript animation engine",
+   "sha": "271ec67",
+   "date": "2026-12-16"
+  },
+  "pmndrs/react-spring": {
+   "full": "pmndrs/react-spring",
+   "stars": 29392,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "✌️ A spring physics based React animation library",
+   "sha": "40c3ce8",
+   "date": "2026-12-14"
+  },
+  "formkit/auto-animate": {
+   "full": "formkit/auto-animate",
+   "stars": 14012,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "A zero-config, drop-in animation utility that adds smooth transitions to your web app. You",
+   "sha": "cdaef56",
+   "date": "2026-11-24"
+  },
+  "microsoft/fluentui": {
+   "full": "microsoft/fluentui",
+   "stars": 20474,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "Fluent UI web represents a collection of utilities, React components, and web components f",
+   "sha": "41c47ef",
+   "date": "2026-12-15"
+  },
+  "emilkowalski/sonner": {
+   "full": "emilkowalski/sonner",
+   "stars": 13515,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "An opinionated toast component for React.",
+   "sha": "5469621",
+   "date": "2026-12-13"
+  },
+  "material-components/material-web": {
+   "full": "material-components/material-web",
+   "stars": 11549,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Material Design Web Components",
+   "sha": "5789292",
+   "date": "2026-12-16"
+  },
+  "style-dictionary/style-dictionary": {
+   "full": "style-dictionary/style-dictionary",
+   "stars": 4946,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "A build system for creating cross-platform styles.",
+   "sha": "539ed7f",
+   "date": "2026-12-16"
+  },
+  "shadcn-ui/ui": {
+   "full": "shadcn-ui/ui",
+   "stars": 130786,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Composable, accessible components with thoughtful defaults. Build your own component libra",
+   "sha": "e6e247e",
+   "date": "2026-12-15"
+  },
+  "microsoft/playwright": {
+   "full": "microsoft/playwright",
+   "stars": 102677,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Fire",
+   "sha": "63ea496",
+   "date": "2026-12-16"
+  },
+  "remotion-dev/remotion": {
+   "full": "remotion-dev/remotion",
+   "stars": 79853,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "🎥      Make videos programmatically with React",
+   "sha": "ae93df8",
+   "date": "2026-12-16"
+  },
+  "radix-ui/primitives": {
+   "full": "radix-ui/primitives",
+   "stars": 19810,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessi",
+   "sha": "ae1f09d",
+   "date": "2026-12-16"
+  },
+  "storybookjs/storybook": {
+   "full": "storybookjs/storybook",
+   "stars": 91975,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Storybook is the industry standard workshop for building, documenting, and testing UI comp",
+   "sha": "046e175",
+   "date": "2026-12-16"
+  },
+  "frankxai/awesome-motion-design-agent-skills": {
+   "full": "frankxai/awesome-motion-design-agent-skills",
+   "stars": 357,
+   "lic": "CC0-1.0",
+   "archived": "false",
+   "desc": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animat",
+   "sha": "f34fb25",
+   "date": "2026-12-07"
+  },
+  "junmer/mcp-server-lottiefiles": {
+   "full": "junmer/mcp-server-lottiefiles",
+   "stars": 19,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "",
+   "sha": "343e7b2",
+   "date": "2025-04-29"
+  },
+  "lottie/lottie-spec": {
+   "full": "lottie/lottie-spec",
+   "sha": "4b55957",
+   "date": "2026-05-29",
+   "stars": 120,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "Lottie Animation format documentation and tools"
+  },
+  "rive-app/rive-wasm": {
+   "full": "rive-app/rive-wasm",
+   "sha": "911d31d",
+   "date": "2026-12-16",
+   "stars": 1071,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and int"
+  },
+  "tokens-studio/figma-plugin": {
+   "full": "tokens-studio/figma-plugin",
+   "sha": "91e9d6c",
+   "date": "2026-12-14",
+   "stars": 1639,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Official repository of the plugin 'Tokens Studio for Figma' (Figma Tokens)"
+  },
+  "theatre-js/theatre": {
+   "full": "theatre-js/theatre",
+   "sha": "6ea82b9",
+   "date": "2024-04-11",
+   "stars": 13329,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Motion design editor for the web"
+  }
+ }
+}

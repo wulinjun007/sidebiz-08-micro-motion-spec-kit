@@ -1,0 +1,9 @@
+{
+ "sd_transforms": "2.0.3",
+ "lines": [
+  "--motion-duration-base: 0.2s",
+  "--motion-duration-fast: 0.12s",
+  "--motion-easing-standard: [object Object]"
+ ],
+ "figma_plugin": "实测受限：Tokens Studio 插件需在 Figma 桌面端运行，本机无 Figma"
+}

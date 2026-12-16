@@ -1,0 +1,59 @@
+{
+ "playwright": "1.66.0",
+ "checks": [
+  {
+   "comp": "press",
+   "expect_ms": 120,
+   "actual_ms": 120,
+   "easing_ok": true,
+   "pass": true
+  },
+  {
+   "comp": "toggle",
+   "expect_ms": 200,
+   "actual_ms": 200,
+   "easing_ok": true,
+   "pass": true
+  },
+  {
+   "comp": "toast",
+   "expect_ms": 200,
+   "actual_ms": 200,
+   "easing_ok": true,
+   "pass": true
+  },
+  {
+   "comp": "modal",
+   "expect_ms": 200,
+   "actual_ms": 200,
+   "easing_ok": true,
+   "pass": true
+  }
+ ],
+ "all_pass": true,
+ "reduced_motion_ok": true,
+ "spinner": [
+  {
+   "prop": "spin",
+   "dur": 800,
+   "iterations": null
+  }
+ ],
+ "reduced_sample": [
+  {
+   "prop": "opacity",
+   "dur": 1,
+   "easing": "cubic-bezier(0, 0, 0.2, 1)"
+  },
+  {
+   "prop": "transform",
+   "dur": 1,
+   "easing": "cubic-bezier(0, 0, 0.2, 1)"
+  }
+ ],
+ "video": {
+  "file": "assets/kit-preview.webm",
+  "bytes": 199980
+ },
+ "seconds": 5.425
+}
